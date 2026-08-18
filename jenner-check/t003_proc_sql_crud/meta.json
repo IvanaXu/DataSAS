@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_proc_sql_crud",
+  "source_file": "t03_SAS_pSQL.sas",
+  "source_blob_sha": "45f5f8191df1a92d256a835985b695d9cdbeea22",
+  "source_commit": "9481477926c53a6b8ca6e5b153554c1967d70b2e",
+  "notes": "PROC SQL CRUD tutorial (CREATE/INSERT/UPDATE/DELETE/SELECT, aggregate functions, GROUP BY/HAVING/ORDER BY, CASE WHEN) against a literal small table and SASHELP.CARS. Copied verbatim, no edits needed -- fully self-contained."
+}

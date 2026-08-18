@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_step_basics",
+  "source_file": "t01_SAS_Base.sas",
+  "source_blob_sha": "0856748b173e3c2dfaeff967de2d36e85eeec47f",
+  "source_commit": "9481477926c53a6b8ca6e5b153554c1967d70b2e",
+  "notes": "Base SAS tutorial: INPUT/CARDS, WHERE, SUBSTR, ROUNDZ, INTCK, KEEP/DROP, nested IF/ELSE, subsetting IF vs WHERE, against SASHELP.CARS. Two substitutions: (1) PROC IMPORT of an external TEST.CSV (GETNAMES=NO) is replaced with an inline DATALINES TMP2 matching the same auto-named VAR1/VAR2 shape the rest of the script sorts/tabulates; the PROC EXPORT to TEST1.CSV is dropped as not meaningful for a bundle. (2) One WHERE clause filters on a variable computed earlier in the same DATA step (WHERE MSRP1 > 50000, where MSRP1 = MSRP + 1) -- invalid in real SAS 9.4 (confirmed via sas-expert dispatch, WHERE only sees the SET source's variables), so it's commented out; the DATA C/E blocks immediately around it already demonstrate the correct IF-based pattern for the same filter."
+}

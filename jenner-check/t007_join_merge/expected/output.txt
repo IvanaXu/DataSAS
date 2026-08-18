@@ -1,0 +1,153 @@
+
+  Obs  NAME  PRODUCT  TYPE
+-----  ----  -------  ----
+    1  A     CAR      40
+    2  B     CAR      42
+    3  C     BUS      44
+    4  D     MOTO     9
+    5  E     BUS      10
+
+  Obs  NAME  PRODUCT  TYPE
+-----  ----  -------  ----
+    1  A     CAR      40
+    2  C     CAR      42
+    3  B     BUS      44
+    4  H     MOTO     9
+    5  J     BUS      10
+
+  Obs  NAME  NPRODUCT  NTYPE
+-----  ----  --------  -----
+    1  A     APPLE     38
+    2  B     BANANA    42
+    3  C     CAT       44
+    4  D     DOG       9
+    5  E     EGG       10
+
+  Obs  NAME  NPRODUCT  NTYPE
+-----  ----  --------  -----
+    1  A     APPLE     38
+    2  A     BANANA    42
+    3  B     CAT       44
+    4  B     DOG       9
+    5  B     EGG       10
+
+  Obs  NAME  PRODUCT  TYPE
+-----  ----  -------  ----
+    1  A     CAR      40
+    2  B     CAR      42
+    3  C     BUS      44
+    4  D     MOTO     9
+    5  E     BUS      10
+    6  A     CAR      40
+    7  C     CAR      42
+    8  B     BUS      44
+    9  H     MOTO     9
+   10  J     BUS      10
+
+  Obs  NAME  PRODUCT  TYPE  NPRODUCT  NTYPE
+-----  ----  -------  ----  --------  -----
+    1  A     CAR      40
+    2  B     CAR      42
+    3  C     BUS      44
+    4  D     MOTO     9
+    5  E     BUS      10
+    6  A                    APPLE     38
+    7  B                    BANANA    42
+    8  C                    CAT       44
+    9  D                    DOG       9
+   10  E                    EGG       10
+
+  Obs  NAME  PRODUCT  TYPE
+-----  ----  -------  ----
+    1  A     CAR      40
+    2  B     CAR      42
+    3  C     BUS      44
+    4  D     MOTO     9
+    5  E     BUS      10
+    6  A     APPLE    38
+    7  B     BANANA   42
+    8  C     CAT      44
+    9  D     DOG      9
+   10  E     EGG      10
+
+  Obs  NAME  PRODUCT  TYPE  NPRODUCT  NTYPE
+-----  ----  -------  ----  --------  -----
+    1  A     CAR      40    APPLE     38
+    2  B     BUS      44    BANANA    42
+    3  C     CAR      42    CAT       44
+    4  H     MOTO     9
+    5  J     BUS      10
+
+  Obs  NAME  PRODUCT  TYPE  NPRODUCT  NTYPE
+-----  ----  -------  ----  --------  -----
+    1  D                    DOG       9
+    2  E                    EGG       10
+
+  Obs  NAME  PRODUCT  TYPE  NPRODUCT  NTYPE
+-----  ----  -------  ----  --------  -----
+    1  A     CAR      40    APPLE     38
+    2  B     BUS      44    BANANA    42
+    3  C     CAR      42    CAT       44
+    4  D                    DOG       9
+    5  E                    EGG       10
+
+  Obs  NAME  PRODUCT  TYPE  NPRODUCT  NTYPE
+-----  ----  -------  ----  --------  -----
+    1  A     CAR      40    APPLE     38
+    2  B     BUS      44    BANANA    42
+    3  C     CAR      42    CAT       44
+
+  Obs  NAME  PRODUCT  TYPE  NPRODUCT  NTYPE
+-----  ----  -------  ----  --------  -----
+    1  A     CAR      40    APPLE     38
+    2  B     BUS      44    BANANA    42
+    3  C     CAR      42    CAT       44
+    4  D                    DOG       9
+    5  E                    EGG       10
+    6  H     MOTO     9
+    7  J     BUS      10
+
+  Obs  NAME  PRODUCT  TYPE  NPRODUCT  NTYPE
+-----  ----  -------  ----  --------  -----
+    1  A     CAR      40    APPLE     38
+    2  B     BUS      44    BANANA    42
+    3  C     CAR      42    CAT       44
+    4  D                    DOG       9
+    5  E                    EGG       10
+    6  H     MOTO     9
+    7  J     BUS      10
+
+  Obs  NAME  PRODUCT  TYPE  NPRODUCT  NTYPE
+-----  ----  -------  ----  --------  -----
+    1  A     CAR      40    APPLE     38
+    2  A     CAR      40    BANANA    42
+    3  B     BUS      44    CAT       44
+    4  B     BUS      44    DOG       9
+    5  B     BUS      44    EGG       10
+    6  C     CAR      42
+    7  H     MOTO     9
+    8  J     BUS      10
+
+  Obs  NAME  NPRODUCT  NTYPE
+-----  ----  --------  -----
+    1  A     APPLE     38
+    2  A     BANANA    42
+    3  B     CAT       44
+    4  B     DOG       9
+    5  B     EGG       10
+
+ANAME  ANPRODUCT  ANTYPE  BNPRODUCT  BNTYPE
+-----  ---------  ------  ---------  ------
+A      APPLE      38      APPLE      38
+A      BANANA     42      APPLE      38
+A      APPLE      38      BANANA     42
+A      BANANA     42      BANANA     42
+B      CAT        44      CAT        44
+B      DOG        9       CAT        44
+B      EGG        10      CAT        44
+B      CAT        44      DOG        9
+B      DOG        9       DOG        9
+B      EGG        10      DOG        9
+B      CAT        44      EGG        10
+B      DOG        9       EGG        10
+B      EGG        10      EGG        10

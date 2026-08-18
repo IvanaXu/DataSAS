@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proc_sort_freq_transpose",
+  "source_file": "t04_SAS_PROC.sas",
+  "source_blob_sha": "f401b8ce613777979494cf4b6524df8ada0fd25b",
+  "source_commit": "9481477926c53a6b8ca6e5b153554c1967d70b2e",
+  "notes": "PROC SORT (NODUPKEY/NOUNIQUEKEY/NODUP), PROC FREQ (one-way, two-way, three-way, WHERE), PROC UNIVARIATE, PROC TRANSPOSE, and PROC SURVEYSELECT (SRS by N, by SAMPRATE, stratified) all against SASHELP.CARS. One throwaway statement dropped: the very first `PROC SORT DATA = SASHELP.CARS; BY MSRP; RUN;` (no OUT=) sorts in place against SASHELP, which is a read-only library in real SAS 9.4 -- nothing downstream reads its result, so it's commented out with a note rather than reproducing an expected failure. Everything else copied verbatim."
+}

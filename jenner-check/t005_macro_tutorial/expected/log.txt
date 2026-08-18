@@ -1,0 +1,286 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option COMPRESS changed to YES.
+NOTE: DATA CARS
+
+
+NOTE: Read 100 rows from SASHELP.CARS.
+NOTE: Wrote CARS (100 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DVAR01
+
+
+NOTE: Read 17 rows from CARS.
+NOTE: Wrote DVAR01 (17 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DVAR02
+
+
+NOTE: Read 17 rows from CARS.
+NOTE: Wrote DVAR02 (17 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DVAR03
+
+
+NOTE: Read 17 rows from CARS.
+NOTE: Wrote DVAR03 (17 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DVAR01
+
+
+NOTE: Read 17 rows from CARS.
+NOTE: Wrote DVAR01 (17 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DVAR02
+
+
+NOTE: Read 17 rows from CARS.
+NOTE: Wrote DVAR02 (17 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DVAR03
+
+
+NOTE: Read 17 rows from CARS.
+NOTE: Wrote DVAR03 (17 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+BMW
+Acura
+NOTE: DATA DVAR1
+
+
+NOTE: Read 18 rows from CARS.
+NOTE: Wrote DVAR1 (18 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _NULL_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+Acura
+NOTE: DATA DVAR2
+
+
+NOTE: Read 18 rows from CARS.
+NOTE: Wrote DVAR2 (18 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable VAR3 = Acura
+NOTE: PROC SQL statement used.
+Acura
+NOTE: PROC SQL 
+
+NOTE: Macro variable VAR3 = Chevrolet
+NOTE: PROC SQL statement used.
+Chevrolet
+NOTE: PROC SQL 
+
+NOTE: Macro variable VAR3 = Chevrolet
+NOTE: Macro variable VAR4 =    19785
+NOTE: PROC SQL statement used.
+Chevrolet    19785
+NOTE: DATA DVAR3
+
+
+NOTE: Read 11 rows from CARS.
+NOTE: Wrote DVAR3 (11 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A
+
+
+NOTE: Wrote A (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+BMW
+NOTE: DATA DVAR_BMW
+
+
+NOTE: Read 17 rows from CARS.
+NOTE: Wrote DVAR_BMW (17 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+Acura
+NOTE: DATA DVAR_Acura
+
+
+NOTE: Read 18 rows from CARS.
+NOTE: Wrote DVAR_Acura (18 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+&V.
+WARNING: Apparent symbolic reference V not resolved.
+BMW
+NOTE: DATA DVAR_BMW
+
+
+NOTE: Read 17 rows from CARS.
+NOTE: Wrote DVAR_BMW (17 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+&V.
+WARNING: Apparent symbolic reference V not resolved.
+BMW
+NOTE: DATA DVAR_BMW
+
+
+NOTE: Read 17 rows from CARS.
+NOTE: Wrote DVAR_BMW (17 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+Acura
+NOTE: DATA DVAR_Acura
+
+
+NOTE: Read 0 rows from CARS.
+NOTE: Wrote DVAR_Acura (0 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A
+
+
+NOTE: Wrote A (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=A
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables
+NOTE: DATA ACCT
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote ACCT (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+10
+NOTE: DATA A_0
+
+
+NOTE: Read 2 rows from ACCT.
+NOTE: Wrote A_0 (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_1
+
+
+NOTE: Read 2 rows from ACCT.
+NOTE: Wrote A_1 (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_2
+
+
+NOTE: Read 2 rows from ACCT.
+NOTE: Wrote A_2 (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_3
+
+
+NOTE: Read 1 rows from ACCT.
+NOTE: Wrote A_3 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_4
+
+
+NOTE: Read 1 rows from ACCT.
+NOTE: Wrote A_4 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_5
+
+
+NOTE: Read 0 rows from ACCT.
+NOTE: Wrote A_5 (0 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_6
+
+
+NOTE: Read 0 rows from ACCT.
+NOTE: Wrote A_6 (0 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_7
+
+
+NOTE: Read 0 rows from ACCT.
+NOTE: Wrote A_7 (0 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_8
+
+
+NOTE: Read 0 rows from ACCT.
+NOTE: Wrote A_8 (0 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_9
+
+
+NOTE: Read 2 rows from ACCT.
+NOTE: Wrote A_9 (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_10
+
+
+NOTE: Read 0 rows from ACCT.
+NOTE: Wrote A_10 (0 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+6
+NOTE: DATA MSRP
+
+
+NOTE: Read 100 rows from CARS.
+NOTE: Wrote MSRP (100 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=MSRP
+
+NOTE: PROC PRINT completed: 6 observations printed, 9 variables
+1 10
+1 + 10 10
+11 10

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_join_merge",
+  "source_file": "t02_SAS_Join.sas",
+  "source_blob_sha": "9d40307aa72fa782c6284ebdddaf1eba9ff5a4ba",
+  "source_commit": "9481477926c53a6b8ca6e5b153554c1967d70b2e",
+  "notes": "SET/MERGE join tutorial (one-to-one, one-to-many via BY, RENAME on SET, all six inner/left/right/anti join patterns via IN=, PROC SQL LEFT JOIN) against small inline DATALINES tables. Two illustrative fragments at the top (`SET t1 t2` and `MERGE t1 t2 ... BY n1`) reference dataset names t1/t2 that are never defined anywhere in the source file -- left commented out with a note rather than inventing content for them; everything else is verbatim."
+}

@@ -1,0 +1,130 @@
+
+No observations in dataset.
+
+  Obs           CUSTR_NBR  SEX
+-----  ------------------  ---
+    1  440101200109090011    1
+    2  360101199901010012    0
+
+  Obs           CUSTR_NBR  SEX
+-----  ------------------  ---
+    1  360101199901010012    0
+
+  Obs           CUSTR_NBR  SEX
+-----  ------------------  ---
+    1  360101199901010012    1
+
+Manufacturer  Model name  Vehicle type  Region of origin  Drive train type  Manufacturer suggested retail price  Invoice price  Engine size (liters)  Number of cylinders  Maximum horsepower  City miles per gallon  Highway miles per gallon  Weight in pounds  Wheelbase in inches  Length in inches
+------------  ----------  ------------  ----------------  ----------------  -----------------------------------  -------------  --------------------  -------------------  ------------------  ---------------------  ------------------------  ----------------  -------------------  ----------------
+Acura         A334 4dr    Sedan         Asia              Rear                                            24620          21911                   2.6                    6                 227                     21                        26              3545                  102               178
+Acura         A764 4dr    Sedan         Asia              Front                                           23010          20478                   2.9                    6                 231                     21                        33              3275                  109               193
+Acura         A804 4dr    Sedan         Asia              Front                                           32010          28488                   2.8                    6                 223                     22                        27              2735                  102               174
+Acura         E162 4dr    Sedan         Asia              Front                                           20645          18993                   2.5                    6                 196                     20                        31              3470                  104               174
+Acura         E592 4dr    Sedan         Asia              Front                                           26255          24154                   2.9                    6                 200                     20                        30              3195                  111               190
+Manufacturer  Model name  Vehicle type  Region of origin  Drive train type  Manufacturer suggested retail price  Invoice price  Engine size (liters)  Number of cylinders  Maximum horsepower  City miles per gallon  Highway miles per gallon  Weight in pounds  Wheelbase in inches  Length in inches
+------------  ----------  ------------  ----------------  ----------------  -----------------------------------  -------------  --------------------  -------------------  ------------------  ---------------------  ------------------------  ----------------  -------------------  ----------------
+Acura         A334 4dr    Sedan         Asia              Rear                                            24620          21911                   2.6                    6                 227                     21                        26              3545                  102               178
+Acura         A764 4dr    Sedan         Asia              Front                                           23010          20478                   2.9                    6                 231                     21                        33              3275                  109               193
+Acura         A804 4dr    Sedan         Asia              Front                                           32010          28488                   2.8                    6                 223                     22                        27              2735                  102               174
+Acura         E162 4dr    Sedan         Asia              Front                                           20645          18993                   2.5                    6                 196                     20                        31              3470                  104               174
+Acura         E592 4dr    Sedan         Asia              Front                                           26255          24154                   2.9                    6                 200                     20                        30              3195                  111               190
+Acura         G643 2dr    Sports        Asia              All                                             48970          43093                   3.6                    8                 334                     16                        23              3410                  100               175
+Acura         G839 SUV    SUV           Asia              Front                                           41670          37086                   4.2                    8                 309                     12                        22              5260                  111               175
+Acura         K420 4dr    Sedan         Asia              Rear                                            29500          26550                   2.9                    6                 169                     18                        27              3585                  101               186
+Acura         K890 4dr    Sedan         Asia              Front                                           23890          21501                   2.5                    6                 165                     19                        28              2770                  105               183
+Acura         M471 2dr    Sports        Asia              Rear                                            49000          44590                   3.6                    8                 318                     15                        28              3835                  102               184
+Acura         R248 4dr    Sedan         Asia              All                                             25525          22462                   2.8                    6                 164                     25                        33              3505                  103               195
+Acura         R678 4dr    Sedan         Asia              Front                                           31135          27398                   3.2                    8                 168                     24                        32              3235                  110               198
+Acura         R718 4dr    Sedan         Asia              Front                                           27135          23878                   2.5                    6                 160                     25                        33              3780                  103               180
+Acura         S925 SUV    SUV           Asia              All                                             32550          29295                   4.5                    8                 201                     17                        23              3930                  110               196
+Acura         T506 4dr    Sedan         Asia              Front                                           21375          19451                   2.6                    6                 232                     23                        29              3160                  100               181
+Acura         T976 4dr    Sedan         Asia              Front                                           28770          26180                   2.8                    6                 228                     23                        30              2810                  105               192
+Acura         V321 Wagon  Wagon         Asia              Front                                           25180          22913                     3                    6                 173                     23                        27              3210                  100               177
+Acura         V557 2dr    Sports        Asia              Rear                                            43880          40369                   3.9                    8                 326                     19                        21              3615                  101               167
+Manufacturer  Manufacturer suggested retail price
+------------  -----------------------------------
+Acura                                       24620
+Acura                                       23010
+Acura                                       32010
+Acura                                       20645
+Acura                                       26255
+Acura                                       48970
+Acura                                       41670
+Acura                                       29500
+Acura                                       23890
+Acura                                       49000
+Acura                                       25525
+Acura                                       31135
+Acura                                       27135
+Acura                                       32550
+Acura                                       21375
+Acura                                       28770
+Acura                                       25180
+Acura                                       43880
+count(cars.msrp)  sum(cars.msrp)  max(cars.msrp)  min(cars.msrp)  avg(cars.msrp)
+----------------  --------------  --------------  --------------  --------------
+              18          555120           49000           20645           30840
+CNT_MSRP  SUM_MSRP  MAX_MSRP  MIN_MSRP  AVG_MSRP
+--------  --------  --------  --------  --------
+      18    555120     49000     20645     30840
+Manufacturer  CNT_MSRP  SUM_MSRP  MAX_MSRP  MIN_MSRP          AVG_MSRP
+------------  --------  --------  --------  --------  ----------------
+Acura               18    555120     49000     20645             30840
+Audi                17    511730     56875     20670  30101.7647058824
+BMW                 17    500915     46895     19785  29465.5882352941
+Buick               18    538850     54795     19810  29936.1111111111
+Cadillac            19    536625     44795     19830  28243.4210526316
+Chevrolet           11    300780     34815     19855  27343.6363636364
+Manufacturer  CNT_MSRP  SUM_MSRP  MAX_MSRP  MIN_MSRP          AVG_MSRP
+------------  --------  --------  --------  --------  ----------------
+Chevrolet           11    300780     34815     19855  27343.6363636364
+Audi                17    511730     56875     20670  30101.7647058824
+BMW                 17    500915     46895     19785  29465.5882352941
+Acura               18    555120     49000     20645             30840
+Buick               18    538850     54795     19810  29936.1111111111
+Cadillac            19    536625     44795     19830  28243.4210526316
+Manufacturer  CNT_MSRP  SUM_MSRP  MAX_MSRP  MIN_MSRP          AVG_MSRP
+------------  --------  --------  --------  --------  ----------------
+Chevrolet           11    300780     34815     19855  27343.6363636364
+Audi                17    511730     56875     20670  30101.7647058824
+BMW                 17    500915     46895     19785  29465.5882352941
+Buick               18    538850     54795     19810  29936.1111111111
+Cadillac            19    536625     44795     19830  28243.4210526316
+Manufacturer  CNT_MSRP  SUM_MSRP  MAX_MSRP  MIN_MSRP          AVG_MSRP
+------------  --------  --------  --------  --------  ----------------
+Chevrolet           11    300780     34815     19855  27343.6363636364
+Audi                17    511730     56875     20670  30101.7647058824
+BMW                 17    500915     46895     19785  29465.5882352941
+Buick               18    538850     54795     19810  29936.1111111111
+Cadillac            19    536625     44795     19830  28243.4210526316
+
+  Obs           Make  CNT_MSRP  SUM_MSRP  MAX_MSRP  MIN_MSRP          AVG_MSRP
+-----  -------------  --------  --------  --------  --------  ----------------
+    1  Audi                 17    511730     56875     20670  30101.7647058824
+    2  BMW                  17    500915     46895     19785  29465.5882352941
+    3  Buick                18    538850     54795     19810  29936.1111111111
+    4  Jaguar               18    537080     46440     20570  29837.7777777778
+    5  Jeep                 18    514255     41555     19690  28569.7222222222
+    6  Kia                  18    530900     49455     19710  29494.4444444444
+    7  Mercedes-Benz        18    551015     55255     19780  30611.9444444444
+    8  Saab                 18    562900     53180     19825  31272.2222222222
+    9  Subaru               18    530215     43175     19850  29456.3888888889
+   10  Volkswagen           18    547810     53855     19895  30433.8888888889
+
+... 11 more observations (showing 10 of 21)
+
+  Obs       Make  SUM_MSRP
+-----  ---------  --------
+    1  Acura        247205
+    2  Audi         174325
+    3  BMW          195125
+    4  Buick        168530
+    5  Cadillac     181040
+    6  Chevrolet    287125
+    7  Chrysler     140765
+    8  Dodge        425045
+    9  Ford         435225
+   10  GMC           91635
+
+... 14 more observations (showing 10 of 24)
+

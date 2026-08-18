@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-08-18T12:49:29Z",
+  "_captured_run_id": "r_2479c09fa4754abe8b99a9cb69c3048c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA A1_1",
+    "NOTE: PROC SORT data=TEST_Z",
+    "NOTE: PROC PRINT data=A4",
+    "NOTE: PROC PRINT data=A7"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_errors": [],
+    "parse_warnings": [],
+    "runtime_errors": [],
+    "runtime_warnings": []
+  }
+}

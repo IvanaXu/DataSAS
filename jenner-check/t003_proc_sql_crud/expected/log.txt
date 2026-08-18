@@ -1,0 +1,69 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC SQL 
+
+NOTE: Table TCUSTR created with 2 columns.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=TCUSTR
+
+NOTE: PROC SQL 
+
+NOTE: 2 row(s) inserted into TCUSTR.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=TCUSTR
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables
+NOTE: PROC SQL 
+
+NOTE: 1 row(s) deleted from TCUSTR.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=TCUSTR
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: PROC SQL 
+
+NOTE: 1 row(s) updated in TCUSTR.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=TCUSTR
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table CARS_GROUP1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=CARS_GROUP1
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables
+NOTE: PROC SQL 
+
+NOTE: Table CARS_GROUP2 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=CARS_GROUP2
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables

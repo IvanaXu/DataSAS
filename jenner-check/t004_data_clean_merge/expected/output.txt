@@ -1,0 +1,210 @@
+
+The SURVEYSELECT Procedure
+
+Selection Method     SRS
+Input Data Set       CAR
+Number of Obs Read   58
+Sample Size          20
+Sampling Weight      2.9000
+
+  Obs   MAKE       MODEL  ORIGIN        ID     ETL_DT    MSRP1    MSRP2  SamplingWeight
+-----  -----  ----------  ------  --------  ---------  -------  -------  --------------
+    1  Acura  A764 4dr    Asia    CAR90002  01APR2019  $23,010  $20,478             2.9
+    2  Acura  E162 4dr    Asia    CAR90004  01APR2019  $20,645  $18,993             2.9
+    3  Acura  K890 4dr    Asia    CAR90009  01APR2019  $23,890  $21,501             2.9
+    4  Acura  M471 2dr            CAR90010  01APR2019  $49,000  $44,590             2.9
+    5  Acura  S925 SUV    Asia    CAR90014  01APR2019  $32,550  $29,295             2.9
+    6  Acura  T976 4dr    Asia    CAR90016  01APR2019  $28,770  $26,180             2.9
+    7  Audi   A962 SUV    Europe  CAR90019  01APR2019  $43,665  $40,171             2.9
+    8  Audi   C543 4dr    Europe  CAR90021  01APR2019      -$1  $23,122             2.9
+    9  Audi   E358 Wagon  Europe  CAR90022  01APR2019  $28,295  $24,899             2.9
+   10  Audi   S457 4dr    Europe  CAR90031  01APR2019  $21,400  $19,688             2.9
+   11  Audi   V755 4dr            CAR90035  01APR2019  $32,035  $28,831             2.9
+   12  BMW    E322 4dr    Europe  CAR90038  01APR2019  $29,545  $27,181             2.9
+   13  BMW    E752 4dr    Europe  CAR90039  01APR2019  $22,150  $20,378             2.9
+   14  BMW    K150 4dr    Europe  CAR90042  01APR2019        .      -$1             2.9
+   15  BMW    K580 4dr    Europe  CAR90043  01APR2019  $31,180  $28,062             2.9
+   16  BMW    M395 Wagon  Europe  CAR90044  01APR2019  $26,195  $23,575             2.9
+   17  BMW    R878 4dr    Europe  CAR90048  01APR2019  $28,815  $25,357             2.9
+   18  BMW    T236 4dr    Europe  CAR90049  01APR2019  $24,665  $22,445             2.9
+   19  BMW    T666 4dr    Europe  CAR90050  01APR2019  $30,275  $27,550             2.9
+   20  Acura  A804 4dr    Asia    CAR90003  01APR2019  $32,010  $28,488             2.9
+
+  Obs   Make     Model  Origin        ID     ETL_DT    MSRP1    MSRP2
+-----  -----  --------  ------  --------  ---------  -------  -------
+    1  Acura  A334 4dr  Asia    CAR90001  01APR2019  $24,620  $21,911
+    2  Acura  A334 4dr  Asia    CAR90001  01APR2019  $24,620  $21,911
+    3  Acura  A764 4dr  Asia    CAR90002  01APR2019  $23,010  $20,478
+    4  Acura  A764 4dr  Asia    CAR90002  01APR2019  $23,010  $20,478
+    5  Acura  A804 4dr  Asia    CAR90003  01APR2019  $32,010  $28,488
+    6  Acura  A804 4dr  Asia    CAR90003  01APR2019  $32,010  $28,488
+    7  Acura  E162 4dr  Asia    CAR90004  01APR2019  $20,645  $18,993
+    8  Acura  E162 4dr  Asia    CAR90004  01APR2019  $20,645  $18,993
+    9  Acura  E592 4dr  Asia    CAR90005  01APR2019  $26,255  $24,154
+   10  Acura  E592 4dr  Asia    CAR90005  19MAR2019  $25,823  $23,831
+   11  Acura  G643 2dr  Asia    CAR90006  01APR2019  $48,970  $43,093
+   12  Acura  G643 2dr  Asia    CAR90006  19MAR2019  $48,538  $42,770
+   13  Acura  G839 SUV  Asia    CAR90007  01APR2019  $41,670  $37,086
+   14  Acura  G839 SUV  Asia    CAR90007  19MAR2019  $41,238  $36,763
+
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+ETL_DT       Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+01APR2019           51    100.00           51       100.00
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+Model name    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+A334 4dr              1     10.00            1        10.00
+A764 4dr              1     10.00            2        20.00
+A804 4dr              1     10.00            3        30.00
+E162 4dr              1     10.00            4        40.00
+E592 4dr              1     10.00            5        50.00
+G643 2dr              1     10.00            6        60.00
+G839 SUV              1     10.00            7        70.00
+K420 4dr              1     10.00            8        80.00
+K890 4dr              1     10.00            9        90.00
+M471 2dr              1     10.00           10       100.00
+
+  Obs   Make  COUNT   PERCENT
+-----  -----  -----  --------
+    1  Acura     18   35.2941
+    2  Audi      17   33.3333
+    3  BMW       16   31.3725
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  MSRP1
+
+                                                        Moments
+
+N                                 50    Sum Weights                       50
+Mean                    29126.860000    Sum Observations      1456343.000000
+Std Deviation           10344.215631    Variance              107002797.020816
+Skewness                    0.006613    Kurtosis                    2.107700
+Uncorrected SS        47661835727.000000    Corrected SS          5243137054.020000
+Coeff Variation            35.514352    Std Error Mean           1462.893004
+
+              Basic Statistical Measures               
+
+Location                Variability                    
+--------  ------------  -------------  ----------------
+Mean      29126.860000  Std Deviation      10344.215631
+Median    27715.000000  Variance       107002797.020816
+Mode         -1.000000  Range              56876.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min           -$1
+1%               -$1
+5%           $20,645
+10%          $21,388
+25% Q1       $23,910
+50% Median   $27,715
+75% Q3       $32,035
+90%          $43,773
+95%          $48,970
+99%          $56,875
+100% Max     $56,875
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+     -$1        20   $43,880        18
+     -$1        21   $46,895        45
+ $20,645         4   $48,970         6
+ $20,690        37   $49,000        10
+ $21,375        15   $56,875        29
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  19.91045    Pr > |t|    <.0001
+                                    Sign           M        23    Pr >= |M|   <.0001
+                                    Signed Rank    S     634.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  MSRP2
+
+                                                        Moments
+
+N                                 51    Sum Weights                       51
+Mean                    25489.529412    Sum Observations      1299966.000000
+Std Deviation            9972.885866    Variance              99458452.494118
+Skewness                   -0.134786    Kurtosis                    1.792620
+Uncorrected SS        38108444216.000000    Corrected SS          4972922624.705881
+Coeff Variation            39.125422    Std Error Mean           1396.483346
+
+              Basic Statistical Measures              
+
+Location                Variability                   
+--------  ------------  -------------  ---------------
+Mean      25489.529412  Std Deviation      9972.885866
+Median    23878.000000  Variance       99458452.494118
+Mode         -1.000000  Range             51188.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min           -$1
+1%               -$1
+5%               -$1
+10%          $18,849
+25% Q1       $20,731
+50% Median   $23,878
+75% Q3       $28,488
+90%          $40,171
+95%          $43,093
+99%          $51,187
+100% Max     $51,187
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+     -$1        40   $40,369        18
+     -$1        41   $42,674        45
+     -$1        42   $43,093         6
+ $18,189        20   $44,590        10
+ $18,414        37   $51,187        29
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.25266    Pr > |t|    <.0001
+                                    Sign           M      22.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       657    Pr >= |S|   <.0001
+
+
+  Obs  IMSRP1  IMSRP2  COUNT   PERCENT
+-----  ------  ------  -----  --------
+    1  MISS    NEW         1    1.9608
+    2  NEW     NORM        2    3.9216
+    3  NORM    NEW         2    3.9216
+    4  NORM    NORM       46   90.1961
+
+  Obs  A  B  A1B  A1B_SUM  A2B  A2B_SUM  A3B  A4B
+-----  -  -  ---  -------  ---  -------  ---  ---
+    1  4  2    6        6    2        2    8    2
+
+  Obs  A  B  A1B  A1B_SUM  A2B  A2B_SUM  A3B  A4B
+-----  -  -  ---  -------  ---  -------  ---  ---
+    1  4  .    .        4    .        4    .    .
+
+  Obs  A  B  A1B  A1B_SUM  A2B  A2B_SUM  A3B  A4B
+-----  -  -  ---  -------  ---  -------  ---  ---
+    1  4  0    4        4    4        4    0    .
+

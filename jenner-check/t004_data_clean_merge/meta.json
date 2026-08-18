@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_data_clean_merge",
+  "source_file": "t06_SAS_Clean.sas",
+  "source_blob_sha": "b9c1cf3d173a4bdf974cf1e8dd7904fb7f7c80b0",
+  "source_commit": "9481477926c53a6b8ca6e5b153554c1967d70b2e",
+  "notes": "Data-cleaning tutorial: multi-output DATA step (two OUTPUT targets), MERGE with IN=, injected missing/garbage/sentinel values (deliberately messy test data -- part of the exercise), NODUPKEY/NOUNIQUEKEY dedup, PROC FREQ profiling, and arithmetic-with-missing demos, against SASHELP.CARS. Copied verbatim, no edits needed. One of the injected garbage strings ('$%g%^u@ed@#rf') contains a %g sequence that both Jenner and real SAS's macro scanner treat as an unresolved macro reference inside a double-quoted string, producing a WARNING (not an error) that the script's own author almost certainly didn't anticipate -- the run still completes with status=ok."
+}
