@@ -1,0 +1,122 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option COMPRESS changed to YES.
+NOTE: DATA CARS
+
+
+NOTE: Read 100 rows from SASHELP.CARS.
+NOTE: Wrote CARS (100 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=SASHELP.CARS
+
+NOTE: Read 428 rows from SASHELP.CARS.
+NOTE: Wrote CARS_MSRP (100 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=SASHELP.CARS
+
+NOTE: Read 428 rows from SASHELP.CARS.
+NOTE: Wrote CARS_MAKE (100 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA CARS_DUP
+
+
+NOTE: Read 100 rows from SASHELP.CARS.
+NOTE: Wrote CARS_DUP (100 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=CARS_DUP
+
+NOTE: PROC PRINT completed: 20 observations printed, 3 variables
+NOTE: PROC SORT data=CARS_DUP
+
+NOTE: 14 duplicate observations were deleted.
+NOTE: Read 20 rows from CARS_DUP.
+NOTE: Wrote CARS_NDK (6 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=CARS_NDK
+
+NOTE: PROC PRINT completed: 6 observations printed, 3 variables
+NOTE: PROC SORT data=CARS_DUP
+
+NOTE: Read 20 rows from CARS_DUP.
+NOTE: Wrote CARS_NQK (17 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=CARS_NQK
+
+NOTE: PROC PRINT completed: 17 observations printed, 3 variables
+NOTE: PROC SORT data=CARS_DUP
+
+NOTE: 7 duplicate observations were deleted.
+NOTE: Read 20 rows from CARS_DUP.
+NOTE: Wrote CARS_ND (13 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=CARS_ND
+
+NOTE: PROC PRINT completed: 13 observations printed, 3 variables
+NOTE: PROC FREQ
+NOTE: Output dataset CARS_FREQ has 3 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=CARS_FREQ
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC UNIVARIATE
+NOTE: PROC UNIVARIATE
+NOTE: PROC UNIVARIATE
+NOTE: DATA CARS_MAMS
+
+
+NOTE: Read 100 rows from SASHELP.CARS.
+NOTE: Wrote CARS_MAMS (100 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=CARS_MAMS
+
+NOTE: 75 duplicate observations were deleted.
+NOTE: Read 100 rows from CARS_MAMS.
+NOTE: Wrote CARS_MAMSD (25 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=CARS_MAMSD
+
+NOTE: PROC PRINT completed: 25 observations printed, 3 variables
+NOTE: PROC TRANSPOSE data=CARS_MAMSD
+
+NOTE: Created 6 rows.
+NOTE: Output written to /tmp/work/r_13258d4a38c549ada88454f3fb8f785e/work/45eb5363-5bc5-4eef-80b5-45cb0f5f0e99/data1.avro.
+NOTE: PROC TRANSPOSE data=CARS_MAMSD
+
+NOTE: Created 6 rows.
+NOTE: Output written to /tmp/work/r_13258d4a38c549ada88454f3fb8f785e/work/45eb5363-5bc5-4eef-80b5-45cb0f5f0e99/cars_m.avro.
+NOTE: PROC PRINT data=CARS_M
+
+NOTE: PROC PRINT completed: 6 observations printed, 8 variables
+NOTE: PROC SURVEYSELECT data=CARS_MAMS
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: PROC PRINT data=CARS_SRS_N3
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables
+NOTE: PROC SURVEYSELECT data=CARS_MAMS
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: PROC PRINT data=CARS_SRS_P1
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
+NOTE: PROC SURVEYSELECT data=CARS_MAMS
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: PROC PRINT data=CARS_SRS_N1
+
+NOTE: PROC PRINT completed: 6 observations printed, 4 variables

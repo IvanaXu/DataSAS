@@ -1,0 +1,194 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA TMP0
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote TMP0 (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=TMP0
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: DATA TMP1
+
+
+NOTE: Read 1 rows from TMP0.
+NOTE: Wrote TMP1 (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=TMP1
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
+NOTE: DATA TMP2
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote TMP2 (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=TMP2
+
+NOTE: PROC PRINT completed: 8 observations printed, 2 variables
+NOTE: DATA TMP3
+
+
+NOTE: Wrote TMP3 (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=TMP3
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables
+NOTE: PROC PRINT data=TMP2
+
+NOTE: PROC PRINT completed: 8 observations printed, 2 variables
+NOTE: PROC SORT data=TMP2
+
+NOTE: Read 8 rows from TMP2.
+NOTE: Wrote TMP2 (8 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=TMP2
+
+NOTE: PROC PRINT completed: 8 observations printed, 2 variables
+NOTE: PROC SORT data=TMP2
+
+NOTE: Read 8 rows from TMP2.
+NOTE: Wrote TMP2 (8 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=TMP2
+
+NOTE: PROC PRINT completed: 8 observations printed, 2 variables
+NOTE: PROC PRINT data=TMP2
+
+NOTE: PROC PRINT completed: 8 observations printed, 2 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=TMP2
+
+NOTE: PROC PRINT completed: 8 observations printed, 2 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA TMP4_1
+
+
+NOTE: Wrote TMP4_1 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=TMP4_1
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: DATA TMP4_2
+
+
+NOTE: Wrote TMP4_2 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=TMP4_2
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables
+NOTE: DATA TMP4_3
+
+
+NOTE: Wrote TMP4_3 (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=TMP4_3
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables
+NOTE: Option COMPRESS changed to YES.
+NOTE: DATA A
+
+
+NOTE: Read 100 rows from SASHELP.CARS.
+NOTE: Wrote A (100 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=A
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables
+NOTE: DATA A
+
+
+NOTE: Read 100 rows from SASHELP.CARS.
+NOTE: Wrote A (100 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=A
+
+NOTE: PROC PRINT completed: 10 observations printed, 3 variables
+NOTE: DATA A
+
+
+NOTE: Read 100 rows from SASHELP.CARS.
+NOTE: Wrote A (100 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=A
+
+NOTE: PROC PRINT completed: 10 observations printed, 1 variables
+NOTE: DATA B1
+
+
+NOTE: Read 100 rows from A.
+NOTE: Wrote B1 (100 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA B2
+
+
+NOTE: Read 100 rows from A.
+NOTE: Wrote B2 (100 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=B1
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables
+NOTE: PROC PRINT data=B2
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables
+NOTE: DATA C
+
+
+NOTE: Read 100 rows from SASHELP.CARS.
+NOTE: Wrote C (2 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=C
+
+NOTE: PROC PRINT completed: 2 observations printed, 1 variables
+NOTE: DATA D
+
+
+NOTE: Read 100 rows from SASHELP.CARS.
+NOTE: Wrote D (100 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=D
+
+NOTE: PROC PRINT completed: 10 observations printed, 1 variables
+NOTE: DATA E
+
+
+NOTE: Read 100 rows from SASHELP.CARS.
+NOTE: Wrote E (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=E
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables

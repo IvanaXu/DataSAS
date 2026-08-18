@@ -1,0 +1,26 @@
+{
+  "_captured_at": "2026-08-18T12:50:43Z",
+  "_captured_run_id": "r_ce128681ced54f0781d15ae74d2506d2",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Wrote DVAR2 (18 rows, 3 columns).",
+    "NOTE: Wrote A (10 rows, 2 columns).",
+    "NOTE: DATA A_4",
+    "NOTE: Wrote MSRP (100 rows, 9 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_errors": [],
+    "parse_warnings": [
+      "Apparent symbolic reference V not resolved.",
+      "Apparent symbolic reference V not resolved."
+    ],
+    "runtime_errors": [],
+    "runtime_warnings": []
+  }
+}

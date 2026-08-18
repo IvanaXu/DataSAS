@@ -1,0 +1,149 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA DEMOY
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote DEMOY (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DEMOY
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables
+NOTE: DATA DEMON
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote DEMON (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DEMON
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables
+NOTE: DATA DDATE
+
+
+NOTE: Wrote DDATE (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DDATE
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
+NOTE: DATA DDATE
+
+
+NOTE: Wrote DDATE (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DDATE
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
+NOTE: DATA SASDATE
+
+
+NOTE: Wrote SASDATE (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=SASDATE
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables
+NOTE: DATA SASDATE_TR
+
+
+NOTE: Wrote SASDATE_TR (1 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=SASDATE_TR
+
+NOTE: PROC PRINT completed: 1 observations printed, 7 variables
+NOTE: DATA DINTNX
+
+
+NOTE: Wrote DINTNX (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DINTNX
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
+NOTE: DATA DINTNXM
+
+
+NOTE: Wrote DINTNXM (1 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DINTNXM
+
+NOTE: PROC PRINT completed: 1 observations printed, 6 variables
+NOTE: DATA DINTNXY
+
+
+NOTE: Wrote DINTNXY (1 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DINTNXY
+
+NOTE: PROC PRINT completed: 1 observations printed, 6 variables
+NOTE: DATA DINTCK
+
+
+NOTE: Wrote DINTCK (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DINTCK
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
+NOTE: DATA DPUT1
+
+
+NOTE: Wrote DPUT1 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DPUT1
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: DATA DPUT2
+
+
+NOTE: Wrote DPUT2 (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DPUT2
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
+NOTE: DATA TA
+
+
+NOTE: Wrote TA (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=TA
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
+NOTE: PROC SQL 
+
+NOTE: Table TB1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=TB1
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
+NOTE: PROC SQL 
+
+NOTE: Table TB2 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=TB2
+
+NOTE: PROC PRINT completed: 1 observations printed, 6 variables

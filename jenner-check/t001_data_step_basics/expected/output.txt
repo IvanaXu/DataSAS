@@ -1,0 +1,229 @@
+
+  Obs  SEX  X1  X2  X3
+-----  ---  --  --  --
+    1  F     1   2   3
+    2  M     4   5   6
+
+  Obs  SEX  X1  X2  X3
+-----  ---  --  --  --
+    1  F     1   2   3
+
+  Obs  VAR1  VAR2
+-----  ----  ----
+    1  A     X
+    2  B     Y
+    3  A     Y
+    4  C     X
+    5  B     X
+    6  A     X
+    7  C     Y
+    8  B     Y
+
+  Obs  A
+-----  -
+    1  1
+
+  Obs  VAR1  VAR2
+-----  ----  ----
+    1  A     X
+    2  B     Y
+    3  A     Y
+    4  C     X
+    5  B     X
+    6  A     X
+    7  C     Y
+    8  B     Y
+
+  Obs  VAR1  VAR2
+-----  ----  ----
+    1  A     X
+    2  A     Y
+    3  A     X
+    4  B     Y
+    5  B     X
+    6  B     Y
+    7  C     X
+    8  C     Y
+
+  Obs  VAR1  VAR2
+-----  ----  ----
+    1  A     X
+    2  A     X
+    3  B     X
+    4  C     X
+    5  A     Y
+    6  B     Y
+    7  B     Y
+    8  C     Y
+
+  Obs  VAR1  VAR2
+-----  ----  ----
+    1  A     X
+    2  A     X
+    3  B     X
+    4  C     X
+    5  A     Y
+    6  B     Y
+    7  B     Y
+    8  C     Y
+
+                                                   The FREQ Procedure
+
+                                  Cumulative    Cumulative
+VAR1    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+A               3     37.50            3        37.50
+B               3     37.50            6        75.00
+C               2     25.00            8       100.00
+
+  Obs  VAR1  VAR2
+-----  ----  ----
+    1  A     X
+    2  A     X
+    3  B     X
+    4  C     X
+    5  A     Y
+    6  B     Y
+    7  B     Y
+    8  C     Y
+
+                                                   The FREQ Procedure
+
+Table of VAR1 by VAR2
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+VAR1 |         X |         Y |      Total
+-----+-----------+-----------+-----------
+A    |         2 |         1 |          3
+     |     25.00 |     12.50 |      37.50
+     |     66.67 |     33.33 |     100.00
+     |     50.00 |     25.00 |      37.50
+-----+-----------+-----------+-----------
+B    |         1 |         2 |          3
+     |     12.50 |     25.00 |      37.50
+     |     33.33 |     66.67 |     100.00
+     |     25.00 |     50.00 |      37.50
+-----+-----------+-----------+-----------
+C    |         1 |         1 |          2
+     |     12.50 |     12.50 |      25.00
+     |     50.00 |     50.00 |     100.00
+     |     25.00 |     25.00 |      25.00
+-----+-----------+-----------+-----------
+Total |         4 |         4 |          8
+
+  Obs    CHAR  SCHAR
+-----  ------  -----
+    1  123456  123
+
+  Obs         PI  RPI1  RPI2
+-----  ---------  ----  ----
+    1  3.1415926  3.14     3
+
+  Obs  DT
+-----  --
+    1   1
+
+  Obs   Make   MSRP
+-----  -----  -----
+    1  Acura  24620
+    2  Acura  23010
+    3  Acura  32010
+    4  Acura  20645
+    5  Acura  26255
+    6  Acura  48970
+    7  Acura  41670
+    8  Acura  29500
+    9  Acura  23890
+   10  Acura  49000
+
+... 90 more observations (showing 10 of 100)
+
+  Obs   Make   MSRP  MSRP1
+-----  -----  -----  -----
+    1  Acura  24620  24621
+    2  Acura  23010  23011
+    3  Acura  32010  32011
+    4  Acura  20645  20646
+    5  Acura  26255  26256
+    6  Acura  48970  48971
+    7  Acura  41670  41671
+    8  Acura  29500  29501
+    9  Acura  23890  23891
+   10  Acura  49000  49001
+
+... 90 more observations (showing 10 of 100)
+
+  Obs  MSRP1
+-----  -----
+    1  24621
+    2  23011
+    3  32011
+    4  20646
+    5  26256
+    6  48971
+    7  41671
+    8  29501
+    9  23891
+   10  49001
+
+... 90 more observations (showing 10 of 100)
+
+  Obs  MSRP1                 MSRP2
+-----  -----  --------------------
+    1  24621  XIAOYU
+    2  23011  XIAOYU
+    3  32011  DAYU3W
+    4  20646  XIAOYU
+    5  26256  XIAOYU
+    6  48971  DAYU3W
+    7  41671  DAYU3W
+    8  29501  XIAOYU
+    9  23891  XIAOYU
+   10  49001  DAYU3W
+
+... 90 more observations (showing 10 of 100)
+
+  Obs  MSRP1                 MSRP2
+-----  -----  --------------------
+    1  24621  DAYU3W
+    2  23011  DAYU3W
+    3  32011  DAYU3W
+    4  20646  DAYU3W
+    5  26256  DAYU3W
+    6  48971  DAYU3W
+    7  41671  DAYU3W
+    8  29501  DAYU3W
+    9  23891  DAYU3W
+   10  49001  DAYU3W
+
+... 90 more observations (showing 10 of 100)
+
+  Obs  MSRP1
+-----  -----
+    1  56876
+    2  54796
+
+  Obs  MSRP1
+-----  -----
+    1  24621
+    2  23011
+    3  32011
+    4  20646
+    5  26256
+    6  48971
+    7  41671
+    8  29501
+    9  23891
+   10  49001
+
+... 90 more observations (showing 10 of 100)
+
+  Obs  MSRP1  MSRP2
+-----  -----  -----
+    1  56876  <
+    2  54796  <
+

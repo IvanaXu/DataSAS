@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_tutorial",
+  "source_file": "t07_SAS_Macro.sas",
+  "source_blob_sha": "998afc4468d1577d03b6caf35bf27daf4764e52b",
+  "source_commit": "9481477926c53a6b8ca6e5b153554c1967d70b2e",
+  "notes": "Macro tutorial: %LET, CALL SYMPUT, PROC SQL SELECT INTO:, %MACRO/%MEND with positional and keyword params, %DO loops, %IF/%THEN/%ELSE, %EVAL, and macro-variable scoping, against SASHELP.CARS. Copied verbatim, no edits needed. The script deliberately references &V. immediately before and after calling %T2(V=BMW) to demonstrate that V is local to the macro -- both real SAS 9.4 and Jenner emit 'Apparent symbolic reference V not resolved' at those two points, which is the teaching point of that block, not an error (status=ok)."
+}

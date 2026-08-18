@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_date_informats",
+  "source_file": "t05_SAS_Date.sas",
+  "source_blob_sha": "f401b8ce613777979494cf4b6524df8ada0fd25b",
+  "source_commit": "9481477926c53a6b8ca6e5b153554c1967d70b2e",
+  "notes": "Date/time tutorial: INFORMAT/FORMAT for dates, SAS date/time/datetime literals, INTNX/INTCK interval arithmetic, PUT/INPUT round-tripping, and PROC SQL PUT/INPUT usage. Copied verbatim, no edits needed -- entirely self-contained on inline DATALINES and literal date constants."
+}
